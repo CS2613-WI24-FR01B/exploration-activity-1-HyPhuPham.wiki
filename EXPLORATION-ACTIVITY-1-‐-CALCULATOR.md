@@ -92,11 +92,11 @@ Definition: Is a cross-platform GUI toolkit, a set of Python bindings for Qt v5.
 
 - The function does the activity (clear all characters on the input box)
 
-if __name__ == "__main__":
-    app = QApplication(sys.argv)
-    window = MyWindow()
-    window.show()
-    sys.exit(app.exec_())
+        if __name__ == "__main__":
+           app = QApplication(sys.argv)
+           window = MyWindow()
+           window.show()
+           sys.exit(app.exec_())
 
 - Main method to run the application 
 
