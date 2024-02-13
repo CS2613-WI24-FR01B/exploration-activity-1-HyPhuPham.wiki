@@ -77,16 +77,16 @@ Definition: Is a cross-platform GUI toolkit, a set of Python bindings for Qt v5.
         self.button.setGeometry(20, 140, 160, 40)
         self.button.clicked.connect(self.process_clear)
 
-Declare a button called "AC" itself
+- Declare a button called "AC" itself
 
-Set the position and size of the button in order (x-axis, y-axis, length, width)
+- Set the position and size of the button in order (x-axis, y-axis, length, width)
 
-Initialize a function to do the activity when pressing the button
+- Initialize a function to do the activity when pressing the button
 
     def process_clear(self):
         self.input_field.setText("")
 
-The function does the activity (clear all characters on the input box)
+- The function does the activity (clear all characters on the input box)
 
 
 
