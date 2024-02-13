@@ -88,5 +88,17 @@ Definition: Is a cross-platform GUI toolkit, a set of Python bindings for Qt v5.
 
 - The function does the activity (clear all characters on the input box)
 
+if __name__ == "__main__":
+    app = QApplication(sys.argv)
+    window = MyWindow()
+    window.show()
+    sys.exit(app.exec_())
 
+- Main method to run the application 
 
+# Note: TO RUN
+ * Step 1: Open the terminal
+ * Step 2: Traverse to the folder where the code at (use: "cd <folder_name>")
+ * Step 3: Use the command line: python <file_name>.py
+
+<img width="1280" alt="terminal use" src="https://github.com/CS2613-WI24-FR01B/exploration-activity-1-HyPhuPham/assets/114414645/6afd0109-e9ab-4499-aa8b-fc726679c6f5">
