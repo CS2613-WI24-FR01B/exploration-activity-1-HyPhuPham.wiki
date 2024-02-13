@@ -47,7 +47,7 @@ This program is a calculator application developed with the purpose is allowing 
 <img width="178" alt="pi-input" src="https://github.com/CS2613-WI24-FR01B/exploration-activity-1-HyPhuPham/assets/114414645/24ab0e76-b9f8-47b8-983d-7a64557766df">
 <img width="181" alt="pi-output" src="https://github.com/CS2613-WI24-FR01B/exploration-activity-1-HyPhuPham/assets/114414645/e9b05815-ef5f-4e78-bb6b-b0350189a58e">
 
-## PyQt5
+## About the PyQt5 package
 Definition: Is a cross-platform GUI toolkit, a set of Python bindings for Qt v5. As well as Java-fx of Java, PyQt5 provides easier ways to develop an interactive desktop application.
 
 ### To use
