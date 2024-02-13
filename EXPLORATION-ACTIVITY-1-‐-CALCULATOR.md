@@ -1,6 +1,12 @@
 # EXPLOIRATION ACTIVITY 1
+My name is Phu Hy Pham - ID: 3741975
+
+My exploration activity 1 is a calculator application
 
 ## CALCULATOR
+My name is Phu Hy Pham - ID: 3741975
+
+My exploration activity 1 is a calculator application
 This program is a calculator application developed with the purpose is allowing users to implement arithmetic calculation
 
 - ***Programming language use:*** Python
