@@ -1,3 +1,5 @@
+[![Review Assignment Due Date](https://classroom.github.com/assets/deadline-readme-button-24ddc0f5d75046c5622901739e7c5dd533143b0c8e959d652212380cedb1ea36.svg)](https://classroom.github.com/a/FJiO-WNb)
+# EA1
 # EXPLOIRATION ACTIVITY 1
 
 ## CALCULATOR
@@ -15,7 +17,7 @@ This program is a calculator application developed with the purpose is allowing 
 
 
 ## About the PyQt5 package
-Definition: Is a cross-platform GUI toolkit, a set of Python bindings for Qt v5. As well as Java-fx of Java, PyQt5 provides easier ways to develop an interactive desktop application.
+Definition: Is a cross-platform GUI toolkit, a set of Python bindings for Qt v5. As well as Java-fx of Java, PyQt5 provides easier ways to develop an interactive desktop application. [1]
 
 * **Year of release:** 1998
 * **Developer:** Riverbank Computing
@@ -92,11 +94,16 @@ Definition: Is a cross-platform GUI toolkit, a set of Python bindings for Qt v5.
 
 <img width="1280" alt="terminal use" src="https://github.com/CS2613-WI24-FR01B/exploration-activity-1-HyPhuPham/assets/114414645/6afd0109-e9ab-4499-aa8b-fc726679c6f5">
 
-# Apperance
+# Reference
+[1] https://www.geeksforgeeks.org/python-introduction-to-pyqt5/
+
+# Application Sample Output
+
+## Apperance
 
 <img width="182" alt="Interface" src="https://github.com/CS2613-WI24-FR01B/exploration-activity-1-HyPhuPham/assets/114414645/e12b6e17-59ec-4900-bf28-ac84ac89a490">
 
-# Fucntions
+## Fucntions
 
 - An input box to display the chosen character and the result
 
@@ -126,3 +133,5 @@ Definition: Is a cross-platform GUI toolkit, a set of Python bindings for Qt v5.
 
 <img width="178" alt="pi-input" src="https://github.com/CS2613-WI24-FR01B/exploration-activity-1-HyPhuPham/assets/114414645/24ab0e76-b9f8-47b8-983d-7a64557766df">
 <img width="181" alt="pi-output" src="https://github.com/CS2613-WI24-FR01B/exploration-activity-1-HyPhuPham/assets/114414645/e9b05815-ef5f-4e78-bb6b-b0350189a58e">
+
+
