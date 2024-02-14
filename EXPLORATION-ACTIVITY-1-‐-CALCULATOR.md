@@ -81,7 +81,7 @@ Definition: Is a cross-platform GUI toolkit, a set of Python bindings for Qt v5.
  
           if __name__ == "__main__":
             app = QApplication(sys.argv)
-            window = MyWindow()
+            window = Calculator()
             window.show()
             sys.exit(app.exec_())
 
